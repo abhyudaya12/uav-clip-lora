@@ -1,0 +1,38 @@
+{
+    "project": "UAV Domain Adaptation using CLIP and LoRA",
+    "dataset": "VisDrone2019-DET",
+    "base_model": "openai/clip-vit-base-patch32",
+    "adaptation": {
+        "method": "LoRA",
+        "target_modules": [
+            "q_proj",
+            "v_proj"
+        ],
+        "rank": 8,
+        "alpha": 16,
+        "dropout": 0.1,
+        "trainable_parameters": 294912,
+        "trainable_percentage": 0.1946
+    },
+    "training": {
+        "epochs": 3,
+        "samples_per_epoch": 20000,
+        "batch_size": 32,
+        "learning_rate": 0.0001,
+        "loss": [
+            0.8948,
+            0.6004,
+            0.5302
+        ]
+    },
+    "baseline": {
+        "accuracy": 0.566853,
+        "macro_f1": 0.349738,
+        "weighted_f1": 0.564731
+    },
+    "lora": {
+        "accuracy": 0.715222,
+        "macro_f1": 0.601289,
+        "weighted_f1": 0.737579
+    }
+}

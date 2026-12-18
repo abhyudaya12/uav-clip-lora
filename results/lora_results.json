@@ -1,0 +1,78 @@
+{
+    "model": "openai/clip-vit-base-patch32",
+    "adaptation": "LoRA",
+    "target_modules": [
+        "q_proj",
+        "v_proj"
+    ],
+    "rank": 8,
+    "alpha": 16,
+    "epochs": 3,
+    "train_samples_per_epoch": 20000,
+    "validation_samples": 21824,
+    "accuracy": 0.7152217741935484,
+    "macro_f1": 0.6012893009330289,
+    "weighted_f1": 0.7375791976805792,
+    "class_comparison": [
+        {
+            "Class": "pedestrian",
+            "Original F1": 0.5228240129164832,
+            "LoRA F1": 0.8407399532213481,
+            "Improvement": 0.3179159403048649
+        },
+        {
+            "Class": "people",
+            "Original F1": 0.23972602739726026,
+            "LoRA F1": 0.7464690900671451,
+            "Improvement": 0.5067430626698849
+        },
+        {
+            "Class": "bicycle",
+            "Original F1": 0.34574132492113563,
+            "LoRA F1": 0.6277292576419214,
+            "Improvement": 0.2819879327207858
+        },
+        {
+            "Class": "car",
+            "Original F1": 0.7853152434158021,
+            "LoRA F1": 0.8192261840251436,
+            "Improvement": 0.03391094060934152
+        },
+        {
+            "Class": "van",
+            "Original F1": 0.36916488222698074,
+            "LoRA F1": 0.47249045587244554,
+            "Improvement": 0.1033255736454648
+        },
+        {
+            "Class": "truck",
+            "Original F1": 0.3411764705882353,
+            "LoRA F1": 0.48239895697522817,
+            "Improvement": 0.14122248638699286
+        },
+        {
+            "Class": "tricycle",
+            "Original F1": 0.112,
+            "LoRA F1": 0.5287610619469026,
+            "Improvement": 0.41676106194690266
+        },
+        {
+            "Class": "awning-tricycle",
+            "Original F1": 0.021645021645021644,
+            "LoRA F1": 0.30355731225296445,
+            "Improvement": 0.2819122906079428
+        },
+        {
+            "Class": "bus",
+            "Original F1": 0.34935897435897434,
+            "LoRA F1": 0.4857142857142857,
+            "Improvement": 0.13635531135531137
+        },
+        {
+            "Class": "motor",
+            "Original F1": 0.4104284976768198,
+            "LoRA F1": 0.7058064516129032,
+            "Improvement": 0.2953779539360834
+        }
+    ]
+}

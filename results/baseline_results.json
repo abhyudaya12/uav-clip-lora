@@ -1,0 +1,20 @@
+{
+    "model": "openai/clip-vit-base-patch32",
+    "dataset": "VisDrone2019-DET",
+    "accuracy": 0.5668530058651027,
+    "macro_f1": 0.3497380455146713,
+    "weighted_f1": 0.5647307836487088,
+    "total_samples": 21824,
+    "classes": [
+        "pedestrian",
+        "people",
+        "bicycle",
+        "car",
+        "van",
+        "truck",
+        "tricycle",
+        "awning-tricycle",
+        "bus",
+        "motor"
+    ]
+}
